@@ -1,4 +1,4 @@
-'''setup and running TAMA Collapse on aligned cluster/polish reads'''
+'''Setup and running TAMA Collapse on aligned cluster/polish reads'''
 
 Get data
 
@@ -51,6 +51,7 @@ go to folder
   1_tc_cluster_nolde_nc
 
 make bash script
+This is for running TAMA Collapse
 
   run_tama_collapse.sh
 
@@ -72,29 +73,24 @@ Fill bash script
   python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a 100 -z 100 -sj sj_priority -sjt 10 -log log_off -b BAM
 
 
-
 run script 
 
   sh run_tama_collapse.sh
 
 make bash script
+This provides a summary of the resulting annotation bed12 file.
 
   run_summary_bed.sh
 
 fill in
 
   file=$1
-
   echo "Genes"
   cat ${file} | awk -F "\t" '{print $4}' | awk -F ";" '{print $1}' | sort | uniq | wc -l
-
   echo "Transcripts"
   cat ${file} | awk -F "\t" '{print $4}' | awk -F ";" '{print $2}' | sort | uniq | wc -l
-
   echo "Multi-exon Transcripts"
   cat ${file} | awk -F "\t" '{if($10>1)print $4}' | awk -F ";" '{print $2}' | sort | uniq | wc -l
-
-
   echo "Multi-exon Genes"
   cat ${file} |  awk -F "\t" '{if($10>1)print $4}' |  awk -F ";" '{print $1}' | sort | uniq | wc -l 
 
