@@ -6,6 +6,7 @@ change directory
   cd 1_data
 
 make bash script
+This converts FLNC bam file into a fasta file
 
   run_flnc_fasta.sh
 
@@ -24,6 +25,7 @@ change directory
   cd ../2_map
 
 make bash script
+This is for running Minimap2
 
   run_minimap2.sh
 
@@ -39,6 +41,7 @@ run script
   sh run_minimap2.sh
 
 make bash script
+This converts the sam file to a bam file
 
   run_sam_to_bam.sh
 
@@ -50,9 +53,9 @@ fill in
   samtools view -bS ${file} > ${outfile}
 
 make bash script
+This sorts the bam file
 
   run_sort.sh
-
 
 fill in
 
