@@ -5,7 +5,7 @@ Get data
 path
 /share/workshop/isoseq_workshop/rkuo/1_data
 
- files
+files
 
 alz.aligned.bam
 alz.collapsed.gff
@@ -14,8 +14,7 @@ alz.polished.cluster_report.csv
 gencode.v33.gtf
 hg38.fa
 
-################
-## make working folders
+make working folders
 
 1_data
 2_map
@@ -24,8 +23,7 @@ hg38.fa
 5_degsig
 6_orf_nmd
 
-################
-## Load modules
+Load modules
 
 samtools/1.10
 bedtools2/2.29.2
@@ -34,35 +32,29 @@ bamtools/2.4.2
 minimap2/2.17
 
 
+'''TAMA Collapse for Iso-Seq3 Cluster/Polish sequences'''
 
 
-#####################################################
-## TAMA Collapse for Iso-Seq3 Cluster/Polish sequences
-#####################################################
+go to folder
 
-################
-## go to folder
 3_collapse
 
-################
-## make sub folders
+make sub folders
+
 1_tc_cluster_nolde_nc
 2_tc_flnc_nolde_nc
 3_tc_flnc_nolde_c
 4_tc_flnc_lde220_nc
 
-################
-## go to folder
+go to folder
 
 1_tc_cluster_nolde_nc
 
-################
-## make bash script
+make bash script
 
 run_tama_collapse.sh
 
-################
-## Fill bash script
+Fill bash script
 
 spath='/share/workshop/isoseq_workshop/rkuo/tama/'
 pscript='tama_collapse.py'
@@ -80,18 +72,16 @@ prefix=`echo ${sam} | sed 's/\.bam//' | awk '{print "tc_nc_nolde_cluster_"$1}' `
 python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a 100 -z 100 -sj sj_priority -sjt 10 -log log_off -b BAM
 
 
-################
-## run script 
+
+run script 
 
 sh run_tama_collapse.sh
 
-################
-## make bash script
+make bash script
 
 run_summary_bed.sh
 
-################
-##fill in
+fill in
 
 file=$1
 
@@ -108,11 +98,7 @@ cat ${file} | awk -F "\t" '{if($10>1)print $4}' | awk -F ";" '{print $2}' | sort
 echo "Multi-exon Genes"
 cat ${file} |  awk -F "\t" '{if($10>1)print $4}' |  awk -F ";" '{print $1}' | sort | uniq | wc -l 
 
-################
-## run script 
+run script 
 
 sh run_summary_bed.sh output.bed
 
-
-
-##############################################
