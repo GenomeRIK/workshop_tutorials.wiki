@@ -9,19 +9,6 @@ untar zxvf /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
 
 git clone https://github.com/GenomeRIK/tama.git
 
-Get data
-
-path
-  /share/workshop/isoseq_workshop/rkuo/1_data
-
-files
-
-  alz.aligned.bam
-  alz.collapsed.gff
-  alz.flnc.bam
-  alz.polished.cluster_report.csv
-  gencode.v33.gtf
-  hg38.fa
 
 make working folders
 
