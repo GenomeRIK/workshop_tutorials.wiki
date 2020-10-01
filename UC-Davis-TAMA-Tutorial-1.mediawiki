@@ -2,6 +2,8 @@
 
 /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
 
+cp /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz .
+
 untar zxvf /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
 
 Get data
