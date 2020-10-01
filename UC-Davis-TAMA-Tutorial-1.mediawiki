@@ -1,14 +1,11 @@
-## setup and running TAMA Collapse on aligned cluster/polish reads
-###############################################################################################################################################################
+'''setup and running TAMA Collapse on aligned cluster/polish reads'''
 
-################
-## Get data
+Get data
 
-# path
+path
 /share/workshop/isoseq_workshop/rkuo/1_data
 
-################
-# files
+ files
 
 alz.aligned.bam
 alz.collapsed.gff
