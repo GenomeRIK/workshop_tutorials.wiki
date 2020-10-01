@@ -10,7 +10,7 @@ untar zxvf /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
 git clone https://github.com/GenomeRIK/tama.git
 
 
-make working folders
+working folders
 
   1_data
   2_map
