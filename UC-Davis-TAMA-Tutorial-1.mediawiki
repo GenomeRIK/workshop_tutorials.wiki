@@ -3,33 +3,33 @@
 Get data
 
 path
-/share/workshop/isoseq_workshop/rkuo/1_data
+  /share/workshop/isoseq_workshop/rkuo/1_data
 
 files
 
-alz.aligned.bam
-alz.collapsed.gff
-alz.flnc.bam
-alz.polished.cluster_report.csv
-gencode.v33.gtf
-hg38.fa
+  alz.aligned.bam
+  alz.collapsed.gff
+  alz.flnc.bam
+  alz.polished.cluster_report.csv
+  gencode.v33.gtf
+  hg38.fa
 
 make working folders
 
-1_data
-2_map
-3_collapse
-4_merge
-5_degsig
-6_orf_nmd
+  1_data
+  2_map
+  3_collapse
+  4_merge
+  5_degsig
+  6_orf_nmd
 
 Load modules
 
-samtools/1.10
-bedtools2/2.29.2
-biopython/1.71
-bamtools/2.4.2 
-minimap2/2.17
+  samtools/1.10
+  bedtools2/2.29.2
+  biopython/1.71
+  bamtools/2.4.2 
+  minimap2/2.17
 
 
 '''TAMA Collapse for Iso-Seq3 Cluster/Polish sequences'''
