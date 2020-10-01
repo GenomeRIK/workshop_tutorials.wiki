@@ -6,6 +6,9 @@ cp /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz .
 
 untar zxvf /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
 
+
+git clone https://github.com/GenomeRIK/tama.git
+
 Get data
 
 path
