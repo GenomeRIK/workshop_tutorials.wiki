@@ -59,17 +59,11 @@ Fill bash script
 
   spath='/share/workshop/isoseq_workshop/rkuo/tama/'
   pscript='tama_collapse.py'
-
   capflag='no_cap'
-
   fpath='/share/workshop/isoseq_workshop/rkuo/1_data/'
   sam='alz.aligned.bam'
-
   fasta='/share/workshop/isoseq_workshop/rkuo/1_data/hg38.fa'
-
   prefix=`echo ${sam} | sed 's/\.bam//' | awk '{print "tc_nc_nolde_cluster_"$1}' `
-
-
   python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a 100 -z 100 -sj sj_priority -sjt 10 -log log_off -b BAM
 
 
