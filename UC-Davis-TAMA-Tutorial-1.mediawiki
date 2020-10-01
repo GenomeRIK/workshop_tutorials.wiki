@@ -1,5 +1,7 @@
 '''Setup and running TAMA Collapse on aligned cluster/polish reads'''
 
+/share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
+
 Get data
 
 path
