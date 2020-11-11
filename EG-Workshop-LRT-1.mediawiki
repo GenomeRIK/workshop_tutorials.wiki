@@ -17,7 +17,7 @@ mkdir 1_lima
 
 Go into that folder. 
 
-""Running LIMA:""
+''Running LIMA:''
 
   /home/training/long_read_transcriptomics/rkuo/1_isoseq/0_data/chrom28_m54041_161210_051053.ccs.bam
 
