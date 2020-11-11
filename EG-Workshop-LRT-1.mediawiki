@@ -1,4 +1,26 @@
 
-
+Path to TAMA:
 /home/training/bin/tama
+
+Path to reference files:
+/home/training/long_read_transcriptomics/rkuo/0_ref_files
+
+Running LIMA:
+
+Make a folder for Iso-Seq processing:
+
+  mkdir 1_isoseq
+
+Go into that folder and make a folder for running LIMA:
+
+mkdir 1_lima
+
+Go into that folder. 
+
+""Running LIMA:""
+
+  /home/training/long_read_transcriptomics/rkuo/1_isoseq/0_data/chrom28_m54041_161210_051053.ccs.bam
+
+  lima --isoseq --dump-clips ${ipath}${bam} ${primers} ${demux}
+
 
