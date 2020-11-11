@@ -116,12 +116,9 @@ Note that you made need to deactivate the conda environment to use Python 2.7 i.
 
 
   file=$1
-
   echo "Genes"
   cat ${file} | awk -F "\t" '{print $4}' | awk -F ";" '{print $1}' | sort | uniq | wc -l
-
   echo "Transcripts"
   cat ${file} | awk -F "\t" '{print $4}' | awk -F ";" '{print $2}' | sort | uniq | wc -l
-
   echo "Multi-exon Transcripts"
   cat ${file} | awk -F "\t" '{if($10>1)print $4}' | awk -F ";" '{print $2}' | sort | uniq | wc -l
