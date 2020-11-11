@@ -48,11 +48,8 @@ REFINE command structure:
 
   spath='/home/training/bin/tama/tama_go/sequence_cleanup/'
   pscript='tama_flnc_polya_cleanup.py'
-
   flnc='chrom28_m54041_161210_051053.flnc.primer_5p--primer_3p.fa'
-
   prefix='chrom28_flnc'
-
   python ${spath}${pscript}  -f ${flnc}  -p ${prefix}
 
 
@@ -105,9 +102,7 @@ Note that you made need to deactivate the conda environment to use Python 2.7 i.
   awobble='100'
   zwobble='100'
   sjt='10'
-
   fasta='/home/training/long_read_transcriptomics/rkuo/0_ref_files/Gallus_gallus.GRCg6a.dna_sm.chromosome.28.fa'
-
   python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a ${awobble} -z ${zwobble} -sj sj_priority -sjt ${sjt} -log log_off -b BAM
 
 
