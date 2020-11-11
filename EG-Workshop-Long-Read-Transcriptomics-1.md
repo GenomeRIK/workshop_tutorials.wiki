@@ -1,0 +1,4 @@
+
+
+/home/training/bin/tama
+
