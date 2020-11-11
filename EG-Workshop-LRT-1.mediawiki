@@ -32,7 +32,7 @@ Path to primer fasta file:
 
 LIMA command structure:
 
-  lima --isoseq --dump-clips ${ipath}${bam} ${primers} ${demux}
+  lima --isoseq --dump-clips ${bam} ${primers} ${output}
 
 
 ''Running REFINE:''
