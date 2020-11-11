@@ -5,7 +5,10 @@ Path to TAMA:
 Path to reference files:
 /home/training/long_read_transcriptomics/rkuo/0_ref_files
 
-Running LIMA:
+PacBio website for Iso-Seq3 pipeline:
+https://github.com/PacificBiosciences/IsoSeq/blob/master/isoseq-clustering.md
+
+''Running LIMA:''
 
 Make a folder for Iso-Seq processing:
 
