@@ -32,3 +32,28 @@ LIMA command structure:
   lima --isoseq --dump-clips ${ipath}${bam} ${primers} ${demux}
 
 
+''Running REFINE:''
+
+REFINE command structure:
+
+  isoseq3 refine  ${bam} ${primers} ${flnc}
+
+
+''Converting from BAM to Fasta:''
+
+  samtools fasta ${bam} > ${fasta}
+
+
+''Running Poly-A cleanup:''
+
+  spath='/home/training/bin/tama/tama_go/sequence_cleanup/'
+  pscript='tama_flnc_polya_cleanup.py'
+
+  flnc='chrom28_m54041_161210_051053.flnc.primer_5p--primer_3p.fa'
+
+  prefix='chrom28_flnc'
+
+  python ${spath}${pscript}  -f ${flnc}  -p ${prefix}
+
+
+
