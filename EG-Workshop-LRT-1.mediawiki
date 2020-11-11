@@ -73,3 +73,40 @@ REFINE command structure:
   minimap2 --secondary=no -ax splice -uf -C5 -t 8 ${ref} ${query} > ${outfile}
 
 
+''Convert from SAM to BAM:''
+
+  samtools view -bS  ${sam} > ${bam}
+
+
+''Sort BAM file::''
+
+  samtools sort ${bam} -o ${outfile}
+
+
+'''Running TAMA Collapse'''
+
+Note that you made need to deactivate the conda environment to use Python 2.7 i.e. :
+
+  source deactivate
+
+''Make folder for running TAMA Collapse in your Iso-Seq folder (and got to folder):''
+
+  mkdir 3_collapse
+
+''Running TAMA Collapse:''
+
+  spath='/home/training/bin/tama/'
+  pscript='tama_collapse.py'
+
+  fpath='/home/training/long_read_transcriptomics/rkuo/1_isoseq/3_map/'
+  sam='mm2_chrom28_flnc_gal6_sort.bam'
+  prefix='tc_mm2_chrom28_flnc_gal6'
+  capflag='capped'
+  awobble='100'
+  zwobble='100'
+  sjt='10'
+
+  fasta='/home/training/long_read_transcriptomics/rkuo/0_ref_files/Gallus_gallus.GRCg6a.dna_sm.chromosome.28.fa'
+
+  python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a ${awobble} -z ${zwobble} -sj sj_priority -sjt ${sjt} -log log_off -b BAM
+
