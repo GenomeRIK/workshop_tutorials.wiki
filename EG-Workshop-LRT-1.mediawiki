@@ -110,3 +110,18 @@ Note that you made need to deactivate the conda environment to use Python 2.7 i.
 
   python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a ${awobble} -z ${zwobble} -sj sj_priority -sjt ${sjt} -log log_off -b BAM
 
+
+
+''Here is a nifty little BASH script for giving a brief summary of TAMA Collapse output:''
+
+
+  file=$1
+
+  echo "Genes"
+  cat ${file} | awk -F "\t" '{print $4}' | awk -F ";" '{print $1}' | sort | uniq | wc -l
+
+  echo "Transcripts"
+  cat ${file} | awk -F "\t" '{print $4}' | awk -F ";" '{print $2}' | sort | uniq | wc -l
+
+  echo "Multi-exon Transcripts"
+  cat ${file} | awk -F "\t" '{if($10>1)print $4}' | awk -F ";" '{print $2}' | sort | uniq | wc -l
