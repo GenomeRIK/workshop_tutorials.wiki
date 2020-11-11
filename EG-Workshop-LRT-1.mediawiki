@@ -46,6 +46,10 @@ REFINE command structure:
 
 ''Running Poly-A cleanup:''
 
+See explanation for this here:
+
+https://twitter.com/GenomeRIK/status/1179788262187110401
+
   spath='/home/training/bin/tama/tama_go/sequence_cleanup/'
   pscript='tama_flnc_polya_cleanup.py'
   flnc='chrom28_m54041_161210_051053.flnc.primer_5p--primer_3p.fa'
