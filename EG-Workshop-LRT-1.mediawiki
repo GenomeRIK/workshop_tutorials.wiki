@@ -19,7 +19,15 @@ Go into that folder.
 
 ''Running LIMA:''
 
+Path to CCS bam file:
+
   /home/training/long_read_transcriptomics/rkuo/1_isoseq/0_data/chrom28_m54041_161210_051053.ccs.bam
+
+Path to primer fasta file:
+
+  /home/training/long_read_transcriptomics/rkuo/1_isoseq/2_lima
+
+LIMA command structure:
 
   lima --isoseq --dump-clips ${ipath}${bam} ${primers} ${demux}
 
