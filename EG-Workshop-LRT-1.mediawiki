@@ -13,7 +13,7 @@ Make a folder for Iso-Seq processing:
 
 Go into that folder and make a folder for running LIMA:
 
-mkdir 1_lima
+  mkdir 1_lima
 
 Go into that folder. 
 
