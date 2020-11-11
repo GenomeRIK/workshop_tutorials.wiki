@@ -43,7 +43,7 @@ REFINE command structure:
 
   isoseq3 refine  ${bam} ${primers} ${flnc}
 
-  isoseq3 refine  chrom28_m54041_161210_051053.demux.bam /home/training/long_read_transcriptomics/rkuo/1_isoseq/2_lima/primers_teloprime.fa  chrom28_m54041_161210_051053.flnc.bam 
+  isoseq3 refine  chrom28_m54041_161210_051053.demux.primer_5p--primer_3p.bam /home/training/long_read_transcriptomics/rkuo/1_isoseq/2_lima/primers_teloprime.fa  chrom28_m54041_161210_051053.flnc.bam 
 
 ''Converting from BAM to Fasta:''
 
