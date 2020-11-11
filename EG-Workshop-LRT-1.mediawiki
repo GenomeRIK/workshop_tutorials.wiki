@@ -49,6 +49,8 @@ REFINE command structure:
 
   samtools fasta ${bam} > ${fasta}
 
+  samtools fasta chrom28_m54041_161210_051053.flnc.primer_5p--primer_3p.bam > chrom28_m54041_161210_051053.flnc.primer_5p--primer_3p.,fay
+
 
 ''Running Poly-A cleanup:''
 
