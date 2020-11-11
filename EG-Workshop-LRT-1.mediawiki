@@ -58,6 +58,13 @@ See explanation for this here:
 
 https://twitter.com/GenomeRIK/status/1179788262187110401
 
+
+Remember to turn off conda environment for this part:
+
+  conda deactivate
+
+Bash scripts as follows:
+
   spath='/home/training/bin/tama/tama_go/sequence_cleanup/'
   pscript='tama_flnc_polya_cleanup.py'
   flnc='chrom28_m54041_161210_051053.flnc.primer_5p--primer_3p.fa'
@@ -78,7 +85,6 @@ https://twitter.com/GenomeRIK/status/1179788262187110401
   ref='/home/training/long_read_transcriptomics/rkuo/0_ref_files/Gallus_gallus.GRCg6a.dna_sm.chromosome.28.fa'
   query='/home/training/long_read_transcriptomics/rkuo/1_isoseq/2_lima/chrom28_flnc.fa'
   outfile='mm2_chrom28_flnc_gal6.sam'
-
   minimap2 --secondary=no -ax splice -uf -C5 -t 8 ${ref} ${query} > ${outfile}
 
 
