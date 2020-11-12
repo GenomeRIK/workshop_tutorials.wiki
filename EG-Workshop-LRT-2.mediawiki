@@ -56,3 +56,24 @@ Basecalled Fastq reads (using Guppy):
   python ${pychopper} -b ${ppath}${pfile} -m edlib -r report_${suffix}.pdf -u unclassified_${suffix}.fq -w rescued_${suffix}.fq ${fastq} full_length_output_${suffix}.fq
 
 
+''Convert fastq to fasta''
+
+full_length_output_sample_ont.fq -> full_length_output_sample_ont.fa
+
+  spath='/home/training/bin/tama/tama_go/format_converter/'
+  pscript='tama_convert_nanopore_fastq_fasta.py'
+  fastq='full_length_output_sample_ont.fq'
+  outfile='full_length_output_sample_ont.fa'
+  python ${spath}${pscript} ${fastq} ${outfile}
+
+
+''Map reads to the genome''
+
+Use the fasta file we just created:
+full_length_output_sample_ont.fa
+
+  ref='/home/training/long_read_transcriptomics/rkuo/0_ref_files/Gallus_gallus.GRCg6a.dna_sm.chromosome.28.fa'
+  query='full_length_output_sample_ont.fa' # make sure to adjust path for your folder structure
+  outfile='mm2_sample_ont_chrom28.sam'
+  minimap2 --secondary=no -ax splice  -t 2 ${ref} ${query} > ${outfile}
+
