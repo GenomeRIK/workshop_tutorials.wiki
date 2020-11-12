@@ -109,12 +109,16 @@ https://broadinstitute.github.io/picard/explain-flags.html
 
 ''Convert from SAM to BAM:''
 
+  sam='mm2_chrom28_flnc_gal6.sam'
+  bam='mm2_chrom28_flnc_gal6.bam'
   samtools view -bS  ${sam} > ${bam}
 
 Output is a BAM file.
 
 ''Sort BAM file::''
 
+  bam='mm2_chrom28_flnc_gal6.bam'
+  bam='mm2_chrom28_flnc_gal6_sort.bam'
   samtools sort ${bam} -o ${outfile}
 
 Output is a BAM file.
