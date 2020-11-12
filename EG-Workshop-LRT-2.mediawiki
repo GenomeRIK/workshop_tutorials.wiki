@@ -16,18 +16,20 @@ Basecalled Fastq reads (using Guppy):
 ''Run SeqKit''
 
   #!/bin/bash
-  hpath='/home/training/long_read_transcriptomics/rkuo/0_ref_files/fastq_1/'
-  opath=`pwd`
-  cd ${hpath}
-  files=(`ls | grep "fastq.gz$" `)
-  numfiles=`ls | grep "fastq.gz$" | wc -l`
+  hpath='/home/training/long_read_transcriptomics/rkuo/0_ref_files/fastq_1/' # path to fastq files from Guppy
+  opath=`pwd` # define output path
+  cd ${hpath} # go to fastq folder
+  files=(`ls | grep "fastq.gz$" `) # get all fastq file names
+  numfiles=`ls | grep "fastq.gz$" | wc -l` # count number of files
   let "numfiles=$numfiles-1"
-  for j in $(seq 0 $numfiles)
+  for j in $(seq 0 $numfiles) # loop through processing each file
   do
   echo ${j}
   input="${files[$j]}"
   outfile=`echo ${files[$j]} | awk -F ".gz" '{print "seqkit_"$1}'`
-  seqkit seq -Q 7 ${input} > ${opath}/${outfile}
+  seqkit seq -Q 7 ${input} > ${opath}/${outfile} # run sekit on each file
   done
+
+
 
 
