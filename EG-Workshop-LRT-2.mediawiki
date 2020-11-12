@@ -55,6 +55,9 @@ The output is a single file containing all the sequences from all the input fast
 
 ''Run Pychopper''
 
+Remember to activate the base conda environment:
+conda activate base
+
   pychopper='/home/training/miniconda3/bin/cdna_classifier.py'
   fastq='/home/training/long_read_transcriptomics/rkuo/2_nanopore/2_seqkit/all_seqkit.fastq' # replace this with the path to your seqkit fastq file
   suffix='sample_ont'
