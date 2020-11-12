@@ -135,6 +135,19 @@ Note that you made need to deactivate the conda environment to use Python 2.7 i.
 
 
 
+Outputs:
+
+  tc_mm2_chrom28_flnc_gal6.bed
+  tc_mm2_chrom28_flnc_gal6_local_density_error.txt
+  tc_mm2_chrom28_flnc_gal6_polya.txt
+  tc_mm2_chrom28_flnc_gal6_read.txt
+  tc_mm2_chrom28_flnc_gal6_strand_check.txt
+  tc_mm2_chrom28_flnc_gal6_trans_read.bed
+  tc_mm2_chrom28_flnc_gal6_trans_report.txt
+  tc_mm2_chrom28_flnc_gal6_varcov.txt
+  tc_mm2_chrom28_flnc_gal6_variants.txt
+
+
 ''Here is a nifty little BASH script for giving a brief summary of TAMA Collapse output:''
 
 
