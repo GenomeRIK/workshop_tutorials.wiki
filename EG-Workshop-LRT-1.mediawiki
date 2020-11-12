@@ -108,10 +108,13 @@ https://broadinstitute.github.io/picard/explain-flags.html
 
   samtools view -bS  ${sam} > ${bam}
 
+Output is a BAM file.
 
 ''Sort BAM file::''
 
   samtools sort ${bam} -o ${outfile}
+
+Output is a BAM file.
 
 
 '''Running TAMA Collapse'''
