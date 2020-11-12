@@ -2,6 +2,8 @@
 
 '''Processing Nanopore cDNA sequencing data'''
 
+See TAMA Wiki for TAMA Manual:
+https://github.com/GenomeRIK/tama/wiki
 
 Path to TAMA:
   /home/training/bin/tama
