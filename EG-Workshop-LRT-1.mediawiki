@@ -4,6 +4,9 @@
 
 See TAMA Wiki for manual:https://github.com/GenomeRIK/tama/wiki
 
+See paper for more in depth explanation:
+https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-020-07123-7
+
 Path to TAMA:
 /home/training/bin/tama
 
