@@ -1,3 +1,43 @@
 
 '''Running TAMA Merge and downstream processes'''
 
+''Comparing the Iso-Seq annotation to the Ensemble annotation''
+
+Start from the folder where your Iso-Seq TAMA Collapse was run. 
+
+Remember to deactivate the conda environment:
+  conda deactivate
+
+Convert the Ensembl GTF file to a BED12 file:
+https://genome.ucsc.edu/FAQ/FAQformat.html
+
+  spath='/home/training/bin/tama/tama_go/format_converter/'
+  pscript='tama_format_gtf_to_bed12_ensembl.py'
+  gtf='/home/training/long_read_transcriptomics/rkuo/0_ref_files/chrom28_Gallus_gallus.GRCg6a.101.gtf'
+  bed='chrom28_Gallus_gallus.GRCg6a.101.bed'
+  python ${spath}${pscript} ${gtf} ${bed}
+
+
+Make the filelist.txt file for input into TAMA Merge (make sure it is tab separated):
+
+  tc_mm2_chrom28_flnc_gal6.bed	capped	1,1,1	tama
+  chrom28_Gallus_gallus.GRCg6a.101.bed	capped	1,1,1	ensembl
+
+
+Make a bash script for running TAMA Merge and run:
+
+  spath='/home/training/bin/tama/'
+  pscript='tama_merge.py'
+  filelist='filelist.txt'
+  prefix='tm_tc_flnc_ensembl'
+  fivethresh='100'
+  threethresh='100'
+  source='ensembl'
+  python ${spath}${pscript} -f ${filelist} -p ${prefix} -a ${fivethresh} -z ${threethresh} -d merge_dup  -s ${source}
+
+
+You should see:
+
+  TAMA Merge has completed successfully!
+
+If it runs successfully. 
