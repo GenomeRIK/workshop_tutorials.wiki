@@ -51,5 +51,19 @@ Outputs should be:
 
 You did it!
 
+Now let's take a look at the results using IGV.
+
+Start another terminal and enter the command:
+  igv
+
+This should open an IGV window.
+
+Load the genome file:
+  Gallus_gallus.GRCg6a.dna_sm.chromosome.28.fa
+
+Load the annotation file (this is the file you just made using TAMA Merge):
+  tc_mm2_chrom28_flnc_gal6.bed
+
+Note that you may have used a different name for this file. 
 
 
