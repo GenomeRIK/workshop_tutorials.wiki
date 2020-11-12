@@ -32,6 +32,9 @@ Basecalled Fastq reads (using Guppy):
   seqkit seq -Q 7 ${input} > ${opath}/${outfile} # run sekit on each file
   done
 
+Example to run:
+bash script.sh
+
 The output is a new fastq file for each original fastq file with low quality reads removed.
 
 
