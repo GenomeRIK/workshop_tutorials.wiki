@@ -112,6 +112,12 @@ SAM is text file. BAM is a compressed binary version of SAM.
   outfile=`echo ${bam} | sed 's/.bam/_sort.bam/'` # just an automatic way to make new name
   samtools sort ${bam} -o ${outfile}
 
+Check BAM file:
+
+  samtools view mm2_sample_ont_chrom28.bam | awk '{print $2}' | sort | uniq -c
+
+Remember to change conda environment:
+conda deactivate
 
 ''Run TAMA Collapse''
 
