@@ -77,3 +77,35 @@ full_length_output_sample_ont.fa
   outfile='mm2_sample_ont_chrom28.sam'
   minimap2 --secondary=no -ax splice  -t 2 ${ref} ${query} > ${outfile}
 
+''Convert SAM to BAM''
+
+SAM ia text file. BAM is a compressed binary version of SAM.
+
+  sam='mm2_sample_ont_chrom28.sam'
+  bam=`echo ${sam} | sed 's/sam$/bam/'`
+  samtools view -bS  ${sam} > ${bam}
+
+''Sort BAM file''
+
+  bam='mm2_sample_ont_chrom28.bam'
+  outfile=`echo ${bam} | sed 's/.bam/_sort.bam/'` # just an automatic way to make new name
+  samtools sort ${bam} -o ${outfile}
+
+
+''Run TAMA Collapse''
+
+  spath='/home/training/bin/tama/'
+  pscript='tama_collapse.py'
+  fpath='/home/training/long_read_transcriptomics/rkuo/2_nanopore/4_mapping/'
+  sam='mm2_sample_ont_chrom28_sort.bam' #the bam file we just made
+  prefix='tc_mm2_sample_ont_chrom28'
+  capflag='capped'
+  awobble='100'
+  zwobble='100'
+  sjt='10'
+  fasta='/home/training/long_read_transcriptomics/rkuo/0_ref_files/Gallus_gallus.GRCg6a.dna_sm.chromosome.28.fa'
+  python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a ${awobble} -z ${zwobble} -sj sj_priority -sjt ${sjt} -log log_off -b BAM
+
+
+
+
