@@ -1,4 +1,9 @@
 
+'''Processing Iso-Seq data'''
+
+
+See TAMA Wiki for manual:https://github.com/GenomeRIK/tama/wiki
+
 Path to TAMA:
 /home/training/bin/tama
 
