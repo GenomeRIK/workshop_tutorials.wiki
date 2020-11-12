@@ -30,6 +30,7 @@ Basecalled Fastq reads (using Guppy):
   seqkit seq -Q 7 ${input} > ${opath}/${outfile} # run sekit on each file
   done
 
+The output is a new fastq file for each original fastq file with low quality reads removed.
 
 
 ''Combine all the fastq outputs from seqkit''
@@ -45,6 +46,7 @@ Basecalled Fastq reads (using Guppy):
   cat ${files[$j]} >> ${outfile}
   done
 
+The output is a single file containing all the sequences from all the input fastq files.
 
 ''Run Pychopper''
 
@@ -54,6 +56,15 @@ Basecalled Fastq reads (using Guppy):
   ppath='/home/training/long_read_transcriptomics/rkuo/2_nanopore/3_pychopper/'
   pfile='primers_teloprime_ont.fa'
   python ${pychopper} -b ${ppath}${pfile} -m edlib -r report_${suffix}.pdf -u unclassified_${suffix}.fq -w rescued_${suffix}.fq ${fastq} full_length_output_${suffix}.fq
+
+
+Outputs:
+
+cdna_classifier_report.tsv
+full_length_output_sample_ont.fq
+report_sample_ont.pdf
+rescued_sample_ont.fq
+unclassified_sample_ont.fq
 
 
 ''Convert fastq to fasta''
