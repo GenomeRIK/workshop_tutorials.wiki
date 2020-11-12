@@ -117,7 +117,7 @@ Check BAM file:
   samtools view mm2_sample_ont_chrom28.bam | awk '{print $2}' | sort | uniq -c
 
 Remember to change conda environment:
-conda deactivate
+  conda deactivate
 
 ''Run TAMA Collapse''
 
