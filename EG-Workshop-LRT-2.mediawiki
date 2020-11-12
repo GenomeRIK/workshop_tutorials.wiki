@@ -32,4 +32,18 @@ Basecalled Fastq reads (using Guppy):
 
 
 
+''Combine all the fastq outputs from seqkit''
+
+  files=(`ls | grep "^seqkit" |grep "fastq$"`)
+  numfiles=`ls |grep "^seqkit" |grep "fastq$" | wc -l`
+  let "numfiles=$numfiles-1"
+  outfile="all_seqkit.fastq"
+  rm ${outfile}
+  for j in $(seq 0 $numfiles)
+  do
+  echo ${j}
+  cat ${files[$j]} >> ${outfile}
+  done
+
+
 
