@@ -76,6 +76,12 @@ Bash scripts as follows:
   prefix='chrom28_flnc'
   python ${spath}${pscript}  -f ${flnc}  -p ${prefix}
 
+Outputs:
+
+  chrom28_flnc.fa
+  chrom28_flnc_polya_flnc_report.txt
+  chrom28_flnc_tails.fa
+
 
 '''Mapping reads to the genome'''
 
