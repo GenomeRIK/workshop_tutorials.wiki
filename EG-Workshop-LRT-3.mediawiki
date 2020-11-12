@@ -36,8 +36,20 @@ Make a bash script for running TAMA Merge and run:
   python ${spath}${pscript} -f ${filelist} -p ${prefix} -a ${fivethresh} -z ${threethresh} -d merge_dup  -s ${source}
 
 
-You should see:
+You should see this if it runs successfully:
 
   TAMA Merge has completed successfully!
 
-If it runs successfully. 
+
+Outputs should be:
+
+  tm_tc_flnc_ensembl.bed
+  tm_tc_flnc_ensembl_gene_report.txt
+  tm_tc_flnc_ensembl_merge.txt
+  tm_tc_flnc_ensembl_trans_report.txt
+
+
+You did it!
+
+
+
