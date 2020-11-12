@@ -1,3 +1,10 @@
 
 
 '''Processing Nanopore cDNA sequencing data'''
+
+
+Reference files:
+
+Basecalled Fastq reads (using Guppy):
+  /home/training/long_read_transcriptomics/rkuo/0_ref_files/fastq_1
+
