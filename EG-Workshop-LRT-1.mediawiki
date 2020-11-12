@@ -121,7 +121,7 @@ Output is a BAM file.
 
 Note that you made need to deactivate the conda environment to use Python 2.7 i.e. :
 
-  source deactivate
+  conda deactivate
 
 ''Make folder for running TAMA Collapse in your Iso-Seq folder (and got to folder):''
 
