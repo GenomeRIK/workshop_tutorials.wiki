@@ -46,4 +46,13 @@ Basecalled Fastq reads (using Guppy):
   done
 
 
+''Run Pychopper''
+
+  pychopper='/home/training/miniconda3/bin/cdna_classifier.py'
+  fastq='/home/training/long_read_transcriptomics/rkuo/2_nanopore/2_seqkit/all_seqkit.fastq' # replace this with the path to your seqkit fastq file
+  suffix='sample_ont'
+  ppath='/home/training/long_read_transcriptomics/rkuo/2_nanopore/3_pychopper/'
+  pfile='primers_teloprime_ont.fa'
+  python ${pychopper} -b ${ppath}${pfile} -m edlib -r report_${suffix}.pdf -u unclassified_${suffix}.fq -w rescued_${suffix}.fq ${fastq} full_length_output_${suffix}.fq
+
 
