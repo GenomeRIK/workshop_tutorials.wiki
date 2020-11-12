@@ -90,9 +90,11 @@ full_length_output_sample_ont.fa
   outfile='mm2_sample_ont_chrom28.sam'
   minimap2 --secondary=no -ax splice  -t 2 ${ref} ${query} > ${outfile}
 
+Output is a SAM file.
+
 ''Convert SAM to BAM''
 
-SAM ia text file. BAM is a compressed binary version of SAM.
+SAM is text file. BAM is a compressed binary version of SAM.
 
   sam='mm2_sample_ont_chrom28.sam'
   bam=`echo ${sam} | sed 's/sam$/bam/'`
@@ -120,5 +122,16 @@ SAM ia text file. BAM is a compressed binary version of SAM.
   python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a ${awobble} -z ${zwobble} -sj sj_priority -sjt ${sjt} -log log_off -b BAM
 
 
+Outputs:
+
+  tc_mm2_sample_ont_chrom28.bed
+  tc_mm2_sample_ont_chrom28_local_density_error.txt
+  tc_mm2_sample_ont_chrom28_polya.txt
+  tc_mm2_sample_ont_chrom28_read.txt
+  tc_mm2_sample_ont_chrom28_strand_check.txt
+  tc_mm2_sample_ont_chrom28_trans_read.bed
+  tc_mm2_sample_ont_chrom28_trans_report.txt
+  tc_mm2_sample_ont_chrom28_varcov.txt
+  tc_mm2_sample_ont_chrom28_variants.txt
 
 
