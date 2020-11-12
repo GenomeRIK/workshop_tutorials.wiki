@@ -3,8 +3,31 @@
 '''Processing Nanopore cDNA sequencing data'''
 
 
-Reference files:
+Path to TAMA:
+  /home/training/bin/tama
+
+Path to reference files:
+  /home/training/long_read_transcriptomics/rkuo/0_ref_files
 
 Basecalled Fastq reads (using Guppy):
   /home/training/long_read_transcriptomics/rkuo/0_ref_files/fastq_1
+
+
+''Run SeqKit''
+
+  #!/bin/bash
+  hpath='/home/training/long_read_transcriptomics/rkuo/0_ref_files/fastq_1/'
+  opath=`pwd`
+  cd ${hpath}
+  files=(`ls | grep "fastq.gz$" `)
+  numfiles=`ls | grep "fastq.gz$" | wc -l`
+  let "numfiles=$numfiles-1"
+  for j in $(seq 0 $numfiles)
+  do
+  echo ${j}
+  input="${files[$j]}"
+  outfile=`echo ${files[$j]} | awk -F ".gz" '{print "seqkit_"$1}'`
+  seqkit seq -Q 7 ${input} > ${opath}/${outfile}
+  done
+
 
