@@ -60,11 +60,11 @@ The output is a single file containing all the sequences from all the input fast
 
 Outputs:
 
-cdna_classifier_report.tsv
-full_length_output_sample_ont.fq
-report_sample_ont.pdf
-rescued_sample_ont.fq
-unclassified_sample_ont.fq
+  cdna_classifier_report.tsv
+  full_length_output_sample_ont.fq
+  report_sample_ont.pdf
+  rescued_sample_ont.fq
+  unclassified_sample_ont.fq
 
 
 ''Convert fastq to fasta''
