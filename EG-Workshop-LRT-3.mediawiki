@@ -170,7 +170,7 @@ Let's look at this file in IGV!
 
 
 
-''Read support and transcript filtering''
+'''Read support and transcript filtering'''
 
 We will now cover generating read support files which can be used for transcript and gene level quantification.
 
@@ -205,7 +205,7 @@ The file should look somegthing like this:
   G3	G3.1	15	1	flnc	flnc:m54041_161210_051053/45809784/ccs
 
 
-''Now we can use this file to run transcript filtering''
+'''Now we can use this file to run transcript filtering'''
 
 Make a bash script:
   spath='/home/training/bin/tama/tama_go/filter_transcript_models/'
