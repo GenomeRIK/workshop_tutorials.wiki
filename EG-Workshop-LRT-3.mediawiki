@@ -107,6 +107,8 @@ Now let's view the resulting annotation file in IGV:
   tm_pacbio_nanopore_ensembl.bed
 
 
+'''TAMA ORF/NMD Pipeline'''
+
 Ok great! Now let's run the ORF/NMD pipeline to get coding region predictions and protein matching.
 
 First we need to convert the Iso-Seq TAMA Collapse bed file into a fasta file.
