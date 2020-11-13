@@ -69,7 +69,7 @@ Load the genome file:
   Gallus_gallus.GRCg6a.dna_sm.chromosome.28.fa
 
 Load the annotation file (this is the file you just made using TAMA Merge):
-  tc_mm2_chrom28_flnc_gal6.bed
+  tm_tc_flnc_ensembl.bed
 
 Note that you may have used a different name for this file. 
 
