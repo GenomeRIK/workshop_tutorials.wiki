@@ -166,3 +166,5 @@ Run the script.
 
 The output is a single file: cds_tc_mm2_chrom28_flnc_gal6.bed
 
+Let's look at this file in IGV!
+
