@@ -96,6 +96,12 @@ Make a bash script to run TAMA Merge:
 
 Run the script. 
 
+You should get these output files:
+  tm_pacbio_nanopore_ensembl.bed
+  tm_pacbio_nanopore_ensembl_gene_report.txt
+  tm_pacbio_nanopore_ensembl_merge.txt
+  tm_pacbio_nanopore_ensembl_trans_report.txt
+
 
 Now let's view the resulting annotation file in IGV:
   tm_pacbio_nanopore_ensembl.bed
