@@ -231,3 +231,13 @@ The fsm_tc_mm2_chrom28_flnc_gal6.bed file is your main annotation file.
 Let's view that on IGV!
 
 
+Other tools/papers to look into!
+
+SQANTI
+Annotation and QC
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5848618/
+
+TAPPAS
+Differential isoform expression
+https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02028-w
+
