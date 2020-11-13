@@ -8,6 +8,11 @@ Start from the folder where your Iso-Seq TAMA Collapse was run.
 Remember to deactivate the conda environment:
   conda deactivate
 
+Check that the deactivation worked with this command:
+  python --version
+
+It should say Python 2.7 or something like that.
+
 Convert the Ensembl GTF file to a BED12 file:
 https://genome.ucsc.edu/FAQ/FAQformat.html
 
