@@ -168,3 +168,66 @@ The output is a single file: cds_tc_mm2_chrom28_flnc_gal6.bed
 
 Let's look at this file in IGV!
 
+
+
+''Read support and transcript filtering''
+
+We will now cover generating read support files which can be used for transcript and gene level quantification.
+
+Go to the folder where your Iso-Seq TAMA Collapse was run. 
+
+Make a filelist_readsupport.txt file for input:
+  flnc	tc_mm2_chrom28_flnc_gal6_trans_read.bed	trans_read
+
+You may need to adjust the naming of the trans_read file above. This will be used by the tama_read_support_levels.py tool.
+
+Make a bash script to run the tama_read_support_levels.py tool:
+  spath='/home/training/bin/tama/tama_go/read_support/'
+  pscript='tama_read_support_levels.py'
+  filelist='filelist_readsupport.txt'
+  prefix='rs_tc_mm2_chrom28_flnc_gal6'
+  merge='no_merge'
+  python ${spath}${pscript} -f ${filelist} -o ${prefix} -m ${merge}
+
+
+Run the script.
+
+You will get a single output:
+  rs_tc_mm2_chrom28_flnc_gal6_read_support.txt
+
+
+Let's have a look. 
+
+The file should look somegthing like this:
+  merge_gene_id	merge_trans_id	gene_read_count	trans_read_count	source_line	support_line
+  G1	G1.1	2	2	flnc	flnc:m54041_161210_051053/68420467/ccs,m54041_161210_051053/45220300/ccs
+  G2	G2.1	1	1	flnc	flnc:m54041_161210_051053/50725832/ccs
+  G3	G3.1	15	1	flnc	flnc:m54041_161210_051053/45809784/ccs
+
+
+''Now we can use this file to run transcript filtering''
+
+Make a bash script:
+  spath='/home/training/bin/tama/tama_go/filter_transcript_models/'
+  pscript='tama_remove_single_read_models_levels.py'
+  bed='tc_mm2_chrom28_flnc_gal6.bed'
+  readsupport='rs_tc_mm2_chrom28_flnc_gal6_read_support.txt'
+  prefix='fsm_tc_mm2_chrom28_flnc_gal6'
+  level='transcript'
+  multi='keep_multi'
+  numsources='1'
+  python ${spath}${pscript} -b ${bed}  -r ${readsupport} -o ${prefix} -l ${level} -k ${multi} -s ${numsources}
+
+Run the bash script.
+
+You should get these outputs files:
+  fsm_tc_mm2_chrom28_flnc_gal6.bed
+  fsm_tc_mm2_chrom28_flnc_gal6_singleton.bed
+  fsm_tc_mm2_chrom28_flnc_gal6_singleton_report.txt
+
+
+The fsm_tc_mm2_chrom28_flnc_gal6.bed file is your main annotation file. 
+
+Let's view that on IGV!
+
+
