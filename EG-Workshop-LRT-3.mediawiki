@@ -1,5 +1,7 @@
-
 '''Running TAMA Merge and downstream processes'''
+
+You can download and install IGV from here if you need to:
+http://software.broadinstitute.org/software/igv/
 
 ''Comparing the Iso-Seq annotation to the Ensemble annotation''
 
