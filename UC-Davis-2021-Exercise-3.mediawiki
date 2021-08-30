@@ -1,4 +1,4 @@
-'''Using TAMA Merge to compare cluster annotation vs flnc annotation'''
+'''Using TAMA Merge to compare Iso-Seq annotation with Gencode/Ensembl'''
 
 
 change directory
