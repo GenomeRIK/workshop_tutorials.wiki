@@ -1,31 +1,13 @@
 '''Setup and running TAMA Collapse on aligned cluster/polish reads'''
 
-/share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
-
-cp /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz .
-
-untar zxvf /share/workshop/isoseq_workshop/rkuo/folder_copy.tar.gz
-
+cp -r /home/genomerik/exercises_tama .
 
 git clone https://github.com/GenomeRIK/tama.git
-
-
-working folders
-
-  1_data
-  2_map
-  3_collapse
-  4_merge
-  5_degsig
-  6_orf_nmd
 
 Load modules
 
   samtools/1.10
-  bedtools2/2.29.2
   biopython/1.71
-  bamtools/2.4.2 
-  minimap2/2.17
 
 
 '''TAMA Collapse for Iso-Seq3 Cluster/Polish sequences'''
