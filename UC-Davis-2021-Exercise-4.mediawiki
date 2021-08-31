@@ -1,4 +1,4 @@
-'''Using TAMA Read Support Levels to get read count info'''
+'''Using TAMA Read Support Levels to get read count info and transcript filtering'''
 
 Let's take a look at the input filelist file:
 
@@ -19,6 +19,31 @@ Take a look at the bash script for running tama_read_support_levels.py
 Run the bash script:
 
   sh run_read_support.sh
+
+Now let's filter out all transcript models with less than 2 read counts.
+Let's take a look at the bash script:
+
+  run_filter_read_counts.sh
+
+It should look like this:
+
+  spath='/home/genomerik/tama/tama_go/filter_transcript_models/'
+  pscript='tama_remove_single_read_models_levels.py'
+  bed='tc_nc_lde220_mm2_alz_flnc_hg38_sort_chrom_cleanup.bed'
+  readsupport='rs_tc_nc_lde220_mm2_alz_flnc_hg38_sort_read_support.txt'
+  prefix='fsm_tc_nc_lde220_mm2_alz_flnc_hg38_sort_chrom_cleanup'
+  level='transcript'
+  multi='remove_multi'
+  python ${spath}${pscript} -b ${bed}  -r ${readsupport} -o ${prefix} -l ${level} -k ${multi} -n 2
+
+Let's run the script:
+
+  sh run_filter_read_counts.sh
+
+Let's run the summary script to see what has changed:
+
+  sh run_summary.bed fsm_tc_nc_lde220_mm2_alz_flnc_hg38_sort_chrom_cleanup.bed
+
 
 
 
