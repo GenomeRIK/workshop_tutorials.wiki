@@ -26,7 +26,6 @@ Script should contain
 
   spath='/home/genomerik/tama/'
   pscript='tama_collapse.py'
-
   fpath='/home/genomerik/test/'
   sam='mm2_alz_flnc_hg38_sort.bam'
   fasta='/home/genomerik/ref_files/hg38.fa'
@@ -34,6 +33,8 @@ Script should contain
   capflag='no_cap'
   echo "python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a 100 -z 100 -sj sj_priority -lde 2 -sjt 20 -log log_off -b BAM"
   python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a 100 -z 100 -sj sj_priority -lde 2 -sjt 20 -log log_off -b BAM
+
+It is using paths from GenomeRIK's folder but you can change the paths to reflect the locations within your folder structure. 
 
 run script 
 
