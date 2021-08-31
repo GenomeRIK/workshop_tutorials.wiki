@@ -58,4 +58,4 @@ Script should contain
 
 You can run like so
 
-  sh run_summary_bed.sh output.bed
+  sh run_summary_bed.sh tc_nc_lde220_mm2_alz_flnc_hg38_sort.bed
