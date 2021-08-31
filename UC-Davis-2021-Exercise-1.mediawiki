@@ -59,3 +59,18 @@ Script should contain
 You can run like so
 
   sh run_summary_bed.sh tc_nc_lde220_mm2_alz_flnc_hg38_sort.bed
+
+
+Filter annotation file for only chromosome level scaffolds. 
+
+Note that this is not a part of TAMA but we are doing this to make some results easier to understand. 
+
+Bash script should contain
+
+  file='tc_nc_lde220_mm2_alz_flnc_hg38_sort.bed'
+  outfile='tc_nc_lde220_mm2_alz_flnc_hg38_sort_chrom_cleanup.bed'
+  cat ${file} | grep -v "_" > ${outfile}
+
+Run bash script
+
+  sh run_chrom_cleanup.sh
