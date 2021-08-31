@@ -45,5 +45,9 @@ Let's run the summary script to see what has changed:
   sh run_summary.bed fsm_tc_nc_lde220_mm2_alz_flnc_hg38_sort_chrom_cleanup.bed
 
 
+As an extra let's look at the output from running the TAMA ORF/NMD pipeline on this Iso-Seq annnotation.
+Open up the file below in IGV to view:
+
+  map_cds_tc_nc_nolde_mm2_alz_flnc_hg38.bed
 
 
