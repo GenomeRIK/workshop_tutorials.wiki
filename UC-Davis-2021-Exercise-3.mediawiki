@@ -40,4 +40,4 @@ run bash script
 
  sh run_summary.bed tm_trio_100.bed
 
-
+Let's take a look at the file in IGV!
