@@ -17,11 +17,23 @@ go to folder
 
   exercises_tama
 
-make bash script
+Look at TAMA Collapse bash script
 This is for running TAMA Collapse
 
   run_tama_collapse.sh
 
+Script should contain
+
+  spath='/home/genomerik/tama/'
+  pscript='tama_collapse.py'
+
+  fpath='/home/genomerik/test/'
+  sam='mm2_alz_flnc_hg38_sort.bam'
+  fasta='/home/genomerik/ref_files/hg38.fa'
+  prefix=`echo ${sam} | sed 's/\.bam//' | awk '{print "tc_nc_lde220_"$1}' `
+  capflag='no_cap'
+  echo "python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a 100 -z 100 -sj sj_priority -lde 2 -sjt 20 -log log_off -b BAM"
+  python ${spath}${pscript} -s ${fpath}${sam} -f ${fasta} -p ${prefix} -d merge_dup -x ${capflag} -a 100 -z 100 -sj sj_priority -lde 2 -sjt 20 -log log_off -b BAM
 
 run script 
 
