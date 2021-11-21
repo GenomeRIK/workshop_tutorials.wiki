@@ -4,6 +4,9 @@ cp -r /home/genomerik/exercises_tama .
 
 git clone https://github.com/GenomeRIK/tama.git
 
+Download hg38.fa reference:
+https://hgdownload.cse.ucsc.edu/goldenpath/hg38/bigZips/hg38.fa.gz
+
 Load modules
 
   samtools/1.10
